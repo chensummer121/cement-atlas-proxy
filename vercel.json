@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://chensummer121.github.io/cement-atlas/$1"
+    }
+  ]
+}
